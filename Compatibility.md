@@ -1,0 +1,1 @@
+# Compatibilty to standard Brainfuck code
