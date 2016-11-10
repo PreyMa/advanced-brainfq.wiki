@@ -17,3 +17,6 @@ These operations are:
 * add        '*'
 * subtract   '_'
 * move       '~' (the target address is specified in the next cell)
+
+If you want to tackle repeating problems you would use functions in higher programming languages which are called when needed. The implemlentation of this principle was one of the main goals of this project and is solved by indicating functions with ':'. The charractes is placed like brackets at the beginning and end of the function. Since there do not exist names for these functions, only numbers are used. The first function gets the id 0 and will be called as the main function by the interpreter at startup. From the main function all other ones are called with '#' and a value afterwards.
+Something like this '#0' would produce a recursion of the main function for example. The calling operator also supports ';' and '$'. This enables calculating function calls and by using smart function numbering, you might save some branching in your code.
