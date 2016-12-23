@@ -32,7 +32,7 @@ There are of course all the standard Brainfuck commands. In addition also the Ad
 | #                 |20  | 2B (+B) | Jump to function                                  | Function ID           |
 
 
-absolute value operator* means '|' and can not be shown in the table due to way the table is formated
+absolute value operator* means '|' and can not be shown in the table due to the way the table is formated
 
 
 ### Value type descriptors
